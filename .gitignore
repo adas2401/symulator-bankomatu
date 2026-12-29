@@ -1,0 +1,16 @@
+build/*
+!build/.gitkeep
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+*.log
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+.vscode/
+.idea/
+build/
+.DS_Store
